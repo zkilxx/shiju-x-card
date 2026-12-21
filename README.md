@@ -186,3 +186,7 @@ design/                    初始设计概念与视觉规格
 实现参考：[Chrome Side Panel API](https://developer.chrome.com/docs/extensions/reference/api/sidePanel)、[Content Scripts](https://developer.chrome.com/docs/extensions/develop/concepts/content-scripts)。
 
 GitHub 标记来自 [Primer Octicons](https://github.com/primer/octicons)，MIT 授权说明保存在 [THIRD_PARTY_NOTICES.txt](extension/THIRD_PARTY_NOTICES.txt)。
+
+## 许可证
+
+本项目的原创内容采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。第三方材料沿用各自的许可证。

@@ -180,3 +180,7 @@ design/                     Initial concept and visual specifications
 References: [Chrome Side Panel API](https://developer.chrome.com/docs/extensions/reference/api/sidePanel), [Content Scripts](https://developer.chrome.com/docs/extensions/develop/concepts/content-scripts).
 
 The GitHub mark comes from [Primer Octicons](https://github.com/primer/octicons). Its MIT notice is included in [THIRD_PARTY_NOTICES.txt](extension/THIRD_PARTY_NOTICES.txt).
+
+## License
+
+Original work in this project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Third-party materials retain their respective licenses.
